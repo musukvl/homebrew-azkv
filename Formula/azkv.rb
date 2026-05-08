@@ -1,24 +1,24 @@
 class Azkv < Formula
   desc "Terminal UI for managing Azure Key Vaults"
   homepage "https://github.com/musukvl/azkv"
-  version "1.2.2"
+  version "1.2.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/musukvl/azkv/releases/download/v1.2.2/azkv-1.2.2-osx-arm64.tar.gz"
-      sha256 "b75ce60bc0a990155d4257eae9205fa835ec1f4f7602ff42de2c3b3af4c0f5ca"
+      url "https://github.com/musukvl/azkv/releases/download/v1.2.3/azkv-1.2.3-osx-arm64.tar.gz"
+      sha256 "36564881bd096b84183040775fd43705b567a0441028343fed6c67d9018cc610"
     end
     on_intel do
-      url "https://github.com/musukvl/azkv/releases/download/v1.2.2/azkv-1.2.2-osx-x64.tar.gz"
-      sha256 "0d7e57d44df4993a3a8372fdad66af7db709147e04904371d3142446da872601"
+      url "https://github.com/musukvl/azkv/releases/download/v1.2.3/azkv-1.2.3-osx-x64.tar.gz"
+      sha256 "eab583d9df7b3d7a454b879d07fd04f5f45d2727bf573b34e01f4df6ac207d73"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/musukvl/azkv/releases/download/v1.2.2/azkv-1.2.2-linux-x64.tar.gz"
-      sha256 "a5480594c7eb21bd991f61c88d825697c5dbbde73e1fa2af5c7615b3c09a51e1"
+      url "https://github.com/musukvl/azkv/releases/download/v1.2.3/azkv-1.2.3-linux-x64.tar.gz"
+      sha256 "ef072b42a2684376d2586d517ab772474fc7aa3c25647e43bef0bb1040399a97"
     end
   end
 
