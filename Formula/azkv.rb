@@ -1,24 +1,24 @@
 class Azkv < Formula
   desc "Terminal UI for managing Azure Key Vaults"
   homepage "https://github.com/musukvl/azkv"
-  version "1.2.5"
+  version "1.2.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/musukvl/azkv/releases/download/v1.2.5/azkv-1.2.5-osx-arm64.tar.gz"
-      sha256 "6811ed53b70178a1c5438c956161a5135f7bc5d5d64692611e2e375754439688"
+      url "https://github.com/musukvl/azkv/releases/download/v1.2.6/azkv-1.2.6-osx-arm64.tar.gz"
+      sha256 "a72a26b85ca9700e8ae6b883f31b072bc514dcceefdcb4a469f9fb072989d280"
     end
     on_intel do
-      url "https://github.com/musukvl/azkv/releases/download/v1.2.5/azkv-1.2.5-osx-x64.tar.gz"
-      sha256 "3e3d3f70909c33e85f9d304e422bbe722d595b85562f9eb53947f09683e63e97"
+      url "https://github.com/musukvl/azkv/releases/download/v1.2.6/azkv-1.2.6-osx-x64.tar.gz"
+      sha256 "e9431494c61fe33c7fe46f5a57901107907fc5d26ee6d5a9fbbba8f02b7ee451"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/musukvl/azkv/releases/download/v1.2.5/azkv-1.2.5-linux-x64.tar.gz"
-      sha256 "f51b979bdf643ce4dfb4c3805b2282ea108619efdcf94246476fb2dc3f352e92"
+      url "https://github.com/musukvl/azkv/releases/download/v1.2.6/azkv-1.2.6-linux-x64.tar.gz"
+      sha256 "e946d5892848bd040499f86861cc1ef86b7115b48659c767e867afc01d77cb1f"
     end
   end
 
@@ -29,6 +29,6 @@ class Azkv < Formula
   end
 
   test do
-    assert_match "Azure Key Vault Manager", shell_output("#{bin}/azkv --help")
+    assert_match version.to_s, shell_output("#{bin}/azkv --version")
   end
 end
