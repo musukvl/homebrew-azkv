@@ -22,10 +22,15 @@ class Azkv < Formula
     end
   end
 
-  depends_on "azure-cli"
-
   def install
     bin.install "azkv"
+  end
+
+  def caveats
+    <<~EOS
+      azkv requires the Azure CLI (az), logged in with `az login`:
+        brew install --cask azure-cli
+    EOS
   end
 
   test do
